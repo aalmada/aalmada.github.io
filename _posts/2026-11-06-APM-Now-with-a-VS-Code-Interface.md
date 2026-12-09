@@ -17,7 +17,7 @@ In [my previous post about APM]({% post_url 2026-05-03-APM-Package-Management-fo
 
 But there was one mismatch. APM is a CLI, and I don’t want every small task to begin with remembering a command, its flags, and which options belong before or after a subcommand. I’m a visual person—and I suspect I’m not the only one. CLIs are excellent when I know exactly what I want to run; when I’m browsing packages or choosing among options, I’d rather see what’s available, make a selection, and know whether it worked.
 
-So I built [APM for VS Code](https://marketplace.visualstudio.com/items?itemName=antao-almada.apm-package-manager): a visual front end for the commands I use most, with the feedback and validation I expect from an editor. The [source is public on GitHub](https://github.com/aalmada/agent-package-manager-extension).
+So I built [APM for VS Code](https://antaoalmada.dev/agent-package-manager-extension/): a visual front end for the commands I use most, with the feedback and validation I expect from an editor. It now has a dedicated website with an overview, screenshots, installation instructions, and compatibility details. The [source is public on GitHub](https://github.com/aalmada/agent-package-manager-extension).
 
 ## From “what was that command?” to “pick a package”
 
@@ -101,4 +101,6 @@ I built the extension entirely with an AI coding agent. I didn’t write its cod
 
 That was the fun of this project: I had an everyday annoyance, and I could turn it into a tool I wanted to use without spending my time typing the implementation. Now I can manage APM visually when I’m in VS Code, and drop back to the CLI whenever that’s the better interface.
 
-If that sounds useful, install [APM - Agent Package Manager](https://marketplace.visualstudio.com/items?itemName=antao-almada.apm-package-manager) from the Visual Studio Marketplace. It’s an independent open-source project, not affiliated with or published by Microsoft. Browse the code, report an issue, or contribute in the [GitHub repository](https://github.com/aalmada/agent-package-manager-extension).
+If that sounds useful, start with the [APM extension website](https://antaoalmada.dev/agent-package-manager-extension/) and install from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=antao-almada.apm-package-manager) or [Open VSX](https://open-vsx.org/extension/antao-almada/apm-package-manager). You can also download a VSIX from [GitHub Releases](https://github.com/aalmada/agent-package-manager-extension/releases).
+
+It’s an independent open-source project, not affiliated with or published by Microsoft. Browse the code, report an issue, or contribute in the [GitHub repository](https://github.com/aalmada/agent-package-manager-extension).
