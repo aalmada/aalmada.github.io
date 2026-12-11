@@ -41,14 +41,6 @@ Freehand returns those decisions to the model.
 
 Instead of dozens of specialized tools, the model gets a shell and builds the abstraction the task needs. Instead of a fixed timeout, it chooses how long to wait. Instead of threshold-based compaction, it edits the native conversation file, replacing stale logs with checkpoints or removing screenshots after inspecting them.
 
-The meter matters because autonomy needs feedback:
-
-```text
-[harness] turn 42 | context 48.7K tokens | $9.32 | 104 min elapsed
-```
-
-It tells the model where it stands, without prescribing what it should do next.
-
 ## The Results
 
 The [Freehand paper](https://arxiv.org/html/2612.02442v2) evaluated five domains and three frontier model families. Across all 11 model-benchmark settings, Freehand achieved the highest score and lowest cost.
@@ -106,5 +98,3 @@ The lesson is not "remove the harness". It is "remove decisions the model can no
 With frontier models, Freehand improved score and cost by letting the model choose its strategy, tools, timeouts, and context. With lower-tier models, prescribed workflows, specialized tools, and automatic memory management compensated for weaker planning and tool use.
 
 That makes Freehand an interesting follow-up to [Models vs. Harnesses](/posts/Models-vs-Harnesses/): the balance shifts as the model becomes capable enough to manage more of its own context.
-
-*Results in this post are based on [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442).*
